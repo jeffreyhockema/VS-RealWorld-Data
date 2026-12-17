@@ -8,9 +8,9 @@ This repository holds no code. The data is made by the baker in the mod's reposi
 
 | Release (tag) | State | Cells | Size | `DataBaseUrls` entry |
 |---|---|---|---|---|
-| `data-us-or-v1` | Oregon plus 15 km | 52 | about 5.4 GB | `https://github.com/jeffreyhockema/VS-RealWorld-Data/releases/download/data-us-or-v1/` |
-| `data-us-wa-v1` | Washington plus 15 km | 43 | about 5.0 GB | `https://github.com/jeffreyhockema/VS-RealWorld-Data/releases/download/data-us-wa-v1/` |
-| `data-us-ca-v1` | California plus 15 km | 74 | about 8.5 GB | `https://github.com/jeffreyhockema/VS-RealWorld-Data/releases/download/data-us-ca-v1/` |
+| `data-us-or-v1` | Oregon plus 15 km | 52 | about 4.9 GB | `https://github.com/jeffreyhockema/VS-RealWorld-Data/releases/download/data-us-or-v1/` |
+| `data-us-wa-v1` | Washington plus 15 km | 43 | about 4.6 GB | `https://github.com/jeffreyhockema/VS-RealWorld-Data/releases/download/data-us-wa-v1/` |
+| `data-us-ca-v1` | California plus 15 km | 74 | about 7.1 GB | `https://github.com/jeffreyhockema/VS-RealWorld-Data/releases/download/data-us-ca-v1/` |
 
 Each release holds one `<cell>.zip` per 1 degree cell (named by its south-west corner: `n44w124` is 44-45 N, 124-123 W), a `manifest.json` (sizes and SHA-256 of every archive and file, the layers, and every dataset's licence and citation), the licence notices below and a `README.txt`.
 
