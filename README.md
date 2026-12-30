@@ -11,7 +11,7 @@ This repository holds no code. The data is made by the baker in the mod's reposi
 | `data-us-or-v2` | Oregon plus 15 km | 52 | about 5.1 GB | `https://github.com/jeffreyhockema/VS-RealWorld-Data/releases/download/data-us-or-v2/` |
 | `data-us-wa-v3` | Washington plus 15 km | 43 | about 4.8 GB | `https://github.com/jeffreyhockema/VS-RealWorld-Data/releases/download/data-us-wa-v3/` |
 | `data-us-ca-v3` | California plus 15 km | 74 | about 12.4 GB | `https://github.com/jeffreyhockema/VS-RealWorld-Data/releases/download/data-us-ca-v3/` |
-| `data-us-nv-v1` | Nevada plus 15 km | 56 | about 4.8 GB | `https://github.com/jeffreyhockema/VS-RealWorld-Data/releases/download/data-us-nv-v1/` |
+| `data-us-nv-v2` | Nevada plus 15 km | 56 | about 4.8 GB | `https://github.com/jeffreyhockema/VS-RealWorld-Data/releases/download/data-us-nv-v2/` |
 | `data-us-id-v2` | Idaho plus 15 km | 51 | about 6.2 GB | `https://github.com/jeffreyhockema/VS-RealWorld-Data/releases/download/data-us-id-v2/` |
 | `data-us-az-v1` | Arizona plus 15 km | 48 | about 8.0 GB | `https://github.com/jeffreyhockema/VS-RealWorld-Data/releases/download/data-us-az-v1/` |
 | `data-us-ut-v1` | Utah plus 15 km | 47 | about 8.1 GB | `https://github.com/jeffreyhockema/VS-RealWorld-Data/releases/download/data-us-ut-v1/` |
@@ -21,8 +21,9 @@ This repository holds no code. The data is made by the baker in the mod's reposi
 | `data-us-id-v1` | Idaho plus 15 km | 51 | about 6.2 GB | `https://github.com/jeffreyhockema/VS-RealWorld-Data/releases/download/data-us-id-v1/` |
 | `data-us-wa-v2` | Washington plus 15 km | 43 | about 4.8 GB | `https://github.com/jeffreyhockema/VS-RealWorld-Data/releases/download/data-us-wa-v2/` |
 | `data-us-ca-v2` | California plus 15 km | 74 | about 12.1 GB | `https://github.com/jeffreyhockema/VS-RealWorld-Data/releases/download/data-us-ca-v2/` |
+| `data-us-nv-v1` | Nevada plus 15 km | 56 | about 4.8 GB | `https://github.com/jeffreyhockema/VS-RealWorld-Data/releases/download/data-us-nv-v1/` |
 
-The newest release of each state is listed first. Later releases of a state have more lidar detail and streams that follow it, repaired lakes (from Oregon's, Washington's and California's v2 on) and, in Idaho's v2, the vegetation of the interior. The earlier releases stay for the worlds made with them: from Real World 0.940 on, a world keeps reading the release it was made with, and new worlds use the newest their version of the mod knows.
+The newest release of each state is listed first. Later releases of a state have more lidar detail and streams that follow it, repaired lakes (from Oregon's, Washington's and California's v2 on) and, in Nevada's and Idaho's v2, the vegetation of the interior. The earlier releases stay for the worlds made with them: from Real World 0.940 on, a world keeps reading the release it was made with, and new worlds use the newest their version of the mod knows.
 
 Each release holds one `<cell>.zip` per 1 degree cell (named by its south-west corner: `n44w124` is 44-45 N, 124-123 W), a `manifest.json` (sizes and SHA-256 of every archive and file, the layers, and every dataset's licence and citation), the licence notices below and a `README.txt`.
 
@@ -35,7 +36,7 @@ Normally nothing: a server (or single-player game) with the Real World mod downl
     "https://github.com/jeffreyhockema/VS-RealWorld-Data/releases/download/data-us-or-v2/",
     "https://github.com/jeffreyhockema/VS-RealWorld-Data/releases/download/data-us-wa-v3/",
     "https://github.com/jeffreyhockema/VS-RealWorld-Data/releases/download/data-us-ca-v3/",
-    "https://github.com/jeffreyhockema/VS-RealWorld-Data/releases/download/data-us-nv-v1/",
+    "https://github.com/jeffreyhockema/VS-RealWorld-Data/releases/download/data-us-nv-v2/",
     "https://github.com/jeffreyhockema/VS-RealWorld-Data/releases/download/data-us-id-v2/",
     "https://github.com/jeffreyhockema/VS-RealWorld-Data/releases/download/data-us-az-v1/",
     "https://github.com/jeffreyhockema/VS-RealWorld-Data/releases/download/data-us-ut-v1/" ] }
