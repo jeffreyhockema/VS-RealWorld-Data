@@ -14,7 +14,7 @@ This repository holds no code. The data is made by the baker in the mod's reposi
 | `data-us-nv-v2` | Nevada plus 15 km | 56 | about 4.8 GB | `https://github.com/jeffreyhockema/VS-RealWorld-Data/releases/download/data-us-nv-v2/` |
 | `data-us-id-v2` | Idaho plus 15 km | 51 | about 6.2 GB | `https://github.com/jeffreyhockema/VS-RealWorld-Data/releases/download/data-us-id-v2/` |
 | `data-us-az-v1` | Arizona plus 15 km | 48 | about 8.0 GB | `https://github.com/jeffreyhockema/VS-RealWorld-Data/releases/download/data-us-az-v1/` |
-| `data-us-ut-v1` | Utah plus 15 km | 47 | about 8.1 GB | `https://github.com/jeffreyhockema/VS-RealWorld-Data/releases/download/data-us-ut-v1/` |
+| `data-us-ut-v2` | Utah plus 15 km | 47 | about 8.1 GB | `https://github.com/jeffreyhockema/VS-RealWorld-Data/releases/download/data-us-ut-v2/` |
 | `data-us-or-v1` | Oregon plus 15 km | 52 | about 4.9 GB | `https://github.com/jeffreyhockema/VS-RealWorld-Data/releases/download/data-us-or-v1/` |
 | `data-us-wa-v1` | Washington plus 15 km | 43 | about 4.6 GB | `https://github.com/jeffreyhockema/VS-RealWorld-Data/releases/download/data-us-wa-v1/` |
 | `data-us-ca-v1` | California plus 15 km | 74 | about 7.1 GB | `https://github.com/jeffreyhockema/VS-RealWorld-Data/releases/download/data-us-ca-v1/` |
@@ -39,7 +39,7 @@ Normally nothing: a server (or single-player game) with the Real World mod downl
     "https://github.com/jeffreyhockema/VS-RealWorld-Data/releases/download/data-us-nv-v2/",
     "https://github.com/jeffreyhockema/VS-RealWorld-Data/releases/download/data-us-id-v2/",
     "https://github.com/jeffreyhockema/VS-RealWorld-Data/releases/download/data-us-az-v1/",
-    "https://github.com/jeffreyhockema/VS-RealWorld-Data/releases/download/data-us-ut-v1/" ] }
+    "https://github.com/jeffreyhockema/VS-RealWorld-Data/releases/download/data-us-ut-v2/" ] }
 ```
 
 To install by hand, unpack the archives into `VintagestoryData/ModData/realworld/cells/<region id>/` (`us-or`, `us-wa`, `us-ca`, `us-nv`, `us-id`, `us-az`, `us-ut`; a newer release of a region the folder already holds goes beside it as `<region id>@<data version>`); letting the mod do it is easier, because it also writes the `coverage.json` the mod reads.
