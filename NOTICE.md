@@ -32,6 +32,7 @@ None of the agencies or organisations named here endorse this data or the mod.
   - Idaho: PRISM Group, Oregon State University, https://prism.oregonstate.edu, accessed 23 Dec 2026
   - Arizona: PRISM Group, Oregon State University, https://prism.oregonstate.edu, accessed 27 Dec 2026
   - Utah: PRISM Group, Oregon State University, https://prism.oregonstate.edu, accessed 29 Dec 2026
+  - Wyoming: PRISM Group, Oregon State University, https://prism.oregonstate.edu, accessed 30 Dec 2026
 - **ESA WorldCover 10 m 2021 v200** (coastal surface, `.rws`): (c) ESA WorldCover project 2021 / Contains modified Copernicus Sentinel data (2021) processed by ESA WorldCover consortium. CC BY 4.0, https://creativecommons.org/licenses/by/4.0/ . Changes: the land-cover classes were resampled to the cells' 1/10800 degree grid and combined with slope, roughness and distance to the sea into sand and rock classes.
 
 ## ODbL 1.0

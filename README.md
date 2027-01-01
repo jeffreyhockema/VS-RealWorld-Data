@@ -1,6 +1,6 @@
 # Real World map data
 
-Baked map data for the [Real World](https://github.com/jeffreyhockema/VS-RealWorld) mod for Vintage Story: real terrain, water, climate, vegetation, geology, soil, fire history, land ownership, roads and building outlines for Oregon, Washington, California, Nevada, Idaho, Arizona and Utah, one release per state. The mod downloads what a world needs by itself on the world's first start; you do not have to do anything here to play.
+Baked map data for the [Real World](https://github.com/jeffreyhockema/VS-RealWorld) mod for Vintage Story: real terrain, water, climate, vegetation, geology, soil, fire history, land ownership, roads and building outlines for Oregon, Washington, California, Nevada, Idaho, Arizona, Utah and Wyoming, one release per state. The mod downloads what a world needs by itself on the world's first start; you do not have to do anything here to play.
 
 This repository holds no code. The data is made by the baker in the mod's repository (`tools/baker`), and packaged by `tools/release/package_data.py` there.
 
@@ -15,6 +15,7 @@ This repository holds no code. The data is made by the baker in the mod's reposi
 | `data-us-id-v2` | Idaho plus 15 km | 51 | about 6.2 GB | `https://github.com/jeffreyhockema/VS-RealWorld-Data/releases/download/data-us-id-v2/` |
 | `data-us-az-v1` | Arizona plus 15 km | 48 | about 8.0 GB | `https://github.com/jeffreyhockema/VS-RealWorld-Data/releases/download/data-us-az-v1/` |
 | `data-us-ut-v2` | Utah plus 15 km | 47 | about 8.1 GB | `https://github.com/jeffreyhockema/VS-RealWorld-Data/releases/download/data-us-ut-v2/` |
+| `data-us-wy-v1` | Wyoming plus 15 km | 54 | about 6.2 GB | `https://github.com/jeffreyhockema/VS-RealWorld-Data/releases/download/data-us-wy-v1/` |
 | `data-us-or-v1` | Oregon plus 15 km | 52 | about 4.9 GB | `https://github.com/jeffreyhockema/VS-RealWorld-Data/releases/download/data-us-or-v1/` |
 | `data-us-wa-v1` | Washington plus 15 km | 43 | about 4.6 GB | `https://github.com/jeffreyhockema/VS-RealWorld-Data/releases/download/data-us-wa-v1/` |
 | `data-us-ca-v1` | California plus 15 km | 74 | about 7.1 GB | `https://github.com/jeffreyhockema/VS-RealWorld-Data/releases/download/data-us-ca-v1/` |
@@ -40,10 +41,11 @@ Normally nothing: a server (or single-player game) with the Real World mod downl
     "https://github.com/jeffreyhockema/VS-RealWorld-Data/releases/download/data-us-nv-v3/",
     "https://github.com/jeffreyhockema/VS-RealWorld-Data/releases/download/data-us-id-v2/",
     "https://github.com/jeffreyhockema/VS-RealWorld-Data/releases/download/data-us-az-v1/",
-    "https://github.com/jeffreyhockema/VS-RealWorld-Data/releases/download/data-us-ut-v2/" ] }
+    "https://github.com/jeffreyhockema/VS-RealWorld-Data/releases/download/data-us-ut-v2/",
+    "https://github.com/jeffreyhockema/VS-RealWorld-Data/releases/download/data-us-wy-v1/" ] }
 ```
 
-To install by hand, unpack the archives into `VintagestoryData/ModData/realworld/cells/<region id>/` (`us-or`, `us-wa`, `us-ca`, `us-nv`, `us-id`, `us-az`, `us-ut`; a newer release of a region the folder already holds goes beside it as `<region id>@<data version>`); letting the mod do it is easier, because it also writes the `coverage.json` the mod reads.
+To install by hand, unpack the archives into `VintagestoryData/ModData/realworld/cells/<region id>/` (`us-or`, `us-wa`, `us-ca`, `us-nv`, `us-id`, `us-az`, `us-ut`, `us-wy`; a newer release of a region the folder already holds goes beside it as `<region id>@<data version>`); letting the mod do it is easier, because it also writes the `coverage.json` the mod reads.
 
 ## What is in a cell
 
